@@ -1,4 +1,4 @@
-This is a python visual programming tool based on tensorflow. It's in the early stages. The idea is to wrap tensorflow in a visual programming GUI so that you can play around with it more easily. The code is a bit messy so I'll have to refactor it at some point.
+This is a python visual programming tool based on tensorflow. It's in the early stages. The idea is to wrap tensorflow in a visual programming GUI so that you can play around with it more easily. The code is a bit messy so I'll have to refactor it at some point. Its all in python and I've tested it on my MacBook Air.
 
 ![screenshot](https://github.com/pauldog/nodes-for-tensorflow/blob/master/screenshot.png)
 
