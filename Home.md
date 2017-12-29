@@ -28,5 +28,7 @@ Then click on **constant**, **variable** or sometimes if you need a non-tensorfl
 
 To create new nodes, you can select one of the common ones like **add** or **multiply** or choose one from the drop down lists.
 
+There is no flow control yet. It simply updates all the nodes every frame by getting there values. Starting with the nodes at the bottom of the graph.
 
+A mandelbrott fractal example:
 ![screenshot](https://github.com/pauldog/nodes-for-tensorflow/blob/master/screenshot2.png)
