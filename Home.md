@@ -1,4 +1,4 @@
-This is a python visual programming tool based on tensorflow. It's in the early stages. I wrote it over Christmas 2017. The idea is to wrap tensorflow in a visual programming GUI so that you can play around with it more easily. The code is a bit messy so I'll have to refactor it at some point. Its all in python and I've tested it on my MacBook Air but should run on anything.
+This is a python visual programming tool based on tensorflow. It's in the early stages. I wrote it over Christmas 2017. The idea is to wrap tensorflow in a visual programming GUI so that you can play around with it more easily. The code is a bit messy so I'll have to refactor it at some point. Its all in python and I've tested it on my MacBook Air but should run on anything. It takes a tensor and tries to guess the best representation. For example a tensor with shape (200,200,3) is most likely an RGB image.
 
 ![screenshot](https://github.com/pauldog/nodes-for-tensorflow/blob/master/screenshot.png)
 
@@ -33,3 +33,6 @@ There is no flow control yet. It simply updates all the nodes every frame by get
 A mandelbrott fractal example:
 ![screenshot](https://github.com/pauldog/nodes-for-tensorflow/blob/master/screenshot2.png)
 To get the variable node in this example type `np.zeros([128,128])` into the input box, select **complex64** from the type drop-down then click **variable**. 
+
+### Still to do
+* Loading and saving
