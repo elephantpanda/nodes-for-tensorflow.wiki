@@ -32,3 +32,4 @@ There is no flow control yet. It simply updates all the nodes every frame by get
 
 A mandelbrott fractal example:
 ![screenshot](https://github.com/pauldog/nodes-for-tensorflow/blob/master/screenshot2.png)
+To get the variable in this example type **np.zeros([128,128])** into the input box, select **complex64** from the type drop-down then click **variable**. 
