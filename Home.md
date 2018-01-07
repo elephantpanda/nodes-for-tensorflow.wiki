@@ -24,7 +24,7 @@ To create constants or variables type the value in the input box. Examples are:
 
 `3.2423`
 
-`[1,2],[3,4]`
+`[[1,2],[3,4]]`
 
 You can also put in python expressions. So to create a 100x100 matrix, try one of these:
 
