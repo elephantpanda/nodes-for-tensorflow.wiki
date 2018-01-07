@@ -32,7 +32,7 @@ You can also put in python expressions. So to create a 100x100 matrix, try one o
 
 `np.full([100,100],0.2)`
 
-You can also select the type such as **int** or **float32** from the drop-down. Then click on **constant**, **variable** or sometimes if you need a non-tensorflow value **list**.
+You can also select the type such as **int32** or **float32** from the drop-down. Then click on **constant**, **variable** or sometimes if you need a non-tensorflow value **list**.
 
 To create new nodes, you can select one of the common ones like **add** or **multiply** or choose one from the drop down lists.
 
