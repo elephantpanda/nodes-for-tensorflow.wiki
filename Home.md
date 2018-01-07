@@ -18,8 +18,6 @@ You may need to install some other libraries. Use:
 
 > pip install image
 
-> pip install 
-
 ### Tips
 ---
 To create constants or variables type the value in the input box. Examples are:
